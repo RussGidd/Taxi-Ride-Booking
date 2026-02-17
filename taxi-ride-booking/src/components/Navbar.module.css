@@ -1,0 +1,102 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0.9rem 1.5rem;
+
+  background: rgba(10, 16, 28, 0.85);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.skipLink {
+  position: absolute;
+  left: 1rem;
+  top: -120px;
+  z-index: 200;
+  padding: 0.55rem 0.8rem;
+  border-radius: 10px;
+  border: 1px solid var(--border-color);
+  background: rgba(10, 16, 28, 0.98);
+  color: var(--text-color);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.skipLink:focus,
+.skipLink:focus-visible {
+  top: 0.75rem;
+}
+
+/* Logo */
+.logo {
+  font-weight: 750;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+  color: var(--text-color);
+}
+
+/* Nav links container */
+.navLinks {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+/* Individual links */
+.navLink {
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+  color: var(--muted-text-color);
+
+  transition: background 120ms ease,
+              color 120ms ease,
+              transform 120ms ease;
+}
+
+.navLink:hover {
+  color: var(--text-color);
+  background: rgba(255, 255, 255, 0.06);
+  transform: translateY(-1px);
+}
+
+/* Active link pill */
+.active {
+  background: linear-gradient(
+    135deg,
+    rgba(34, 211, 238, 0.95),
+    rgba(34, 211, 238, 0.65)
+  );
+  color: #061018;
+  box-shadow: 0 6px 18px rgba(34, 211, 238, 0.25);
+}
+
+@media (max-width: 860px) {
+  .navbar {
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    padding: 0.8rem 1rem;
+  }
+
+  .logo {
+    width: 100%;
+  }
+
+  .navLinks {
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+  }
+
+  .navLink {
+    padding: 0.4rem 0.75rem;
+    font-size: 0.95rem;
+  }
+}

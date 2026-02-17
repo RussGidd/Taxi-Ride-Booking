@@ -1,0 +1,331 @@
+.pageSection {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 48px 18px 64px;
+  display: grid;
+  gap: 28px;
+}
+
+/* HERO */
+.heroSection {
+  position: relative;
+  border-radius: calc(var(--radius) + 8px);
+  padding: 44px 22px;
+  overflow: hidden;
+
+  background:
+    radial-gradient(900px 450px at 20% 0%, rgba(34, 211, 238, 0.18), transparent 60%),
+    radial-gradient(800px 400px at 90% 10%, rgba(251, 113, 133, 0.12), transparent 55%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.02));
+
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+
+/* A subtle aero sheen */
+.heroSection::before {
+  content: "";
+  position: absolute;
+  inset: -40%;
+  background: linear-gradient(
+    115deg,
+    transparent 35%,
+    rgba(255, 255, 255, 0.10) 45%,
+    transparent 55%
+  );
+  transform: rotate(10deg);
+  pointer-events: none;
+  opacity: 0.35;
+}
+
+/* Tiny dot texture */
+.heroSection::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(234, 240, 255, 0.10) 1px, transparent 1px);
+  background-size: 18px 18px;
+  opacity: 0.18;
+  pointer-events: none;
+}
+
+.heroTag {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  width: fit-content;
+
+  padding: 8px 12px;
+  border-radius: 999px;
+
+  border: 1px solid var(--border);
+  background: rgba(15, 26, 48, 0.55);
+  backdrop-filter: blur(10px);
+
+  color: var(--muted);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  position: relative;
+  z-index: 1;
+}
+
+.heroTitle {
+  margin: 14px 0 10px;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  line-height: 1.06;
+  letter-spacing: -0.02em;
+  position: relative;
+  z-index: 1;
+}
+
+.heroText {
+  max-width: 58ch;
+  margin: 0;
+  color: var(--muted);
+  font-size: 1.05rem;
+  line-height: 1.55;
+  position: relative;
+  z-index: 1;
+}
+
+/* BUTTONS */
+.heroButtons {
+  margin-top: 18px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  position: relative;
+  z-index: 1;
+}
+
+.primaryButton,
+.secondaryButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  padding: 12px 16px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 650;
+  letter-spacing: 0.01em;
+
+  border: 1px solid var(--border);
+  transition: transform 120ms ease, box-shadow 120ms ease, background 120ms ease;
+}
+
+.primaryButton {
+  background: linear-gradient(135deg, rgba(34, 211, 238, 0.95), rgba(34, 211, 238, 0.65));
+  color: #061018;
+  box-shadow: 0 12px 28px rgba(34, 211, 238, 0.18);
+}
+
+.primaryButton:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 16px 34px rgba(34, 211, 238, 0.22);
+}
+
+.secondaryButton {
+  background: rgba(15, 26, 48, 0.55);
+  backdrop-filter: blur(10px);
+  color: var(--text);
+}
+
+.secondaryButton:hover {
+  transform: translateY(-1px);
+  background: rgba(15, 26, 48, 0.72);
+}
+
+/* TRUST BAR */
+.trustBar {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+
+  padding: 14px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: rgba(15, 26, 48, 0.45);
+  backdrop-filter: blur(10px);
+}
+
+.trustBar p {
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 14px;
+
+  border: 1px solid rgba(234, 240, 255, 0.10);
+  background: rgba(255, 255, 255, 0.03);
+
+  text-align: center;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+/* SHARED BLOCKS */
+.sectionBlock {
+  display: grid;
+  gap: 0.7rem;
+}
+
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+}
+
+.sectionTitle {
+  margin: 6px 0 12px;
+  font-size: 1.3rem;
+  letter-spacing: -0.01em;
+}
+
+.sectionLink {
+  color: var(--brand-color);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.sectionSubtext {
+  margin: 0;
+  color: var(--muted-text-color);
+}
+
+/* FEATURED GRID */
+.featuredGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+/* FLEET */
+.fleetGrid {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.fleetCard {
+  background: rgba(15, 26, 48, 0.55);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  padding: 1rem;
+  backdrop-filter: blur(10px);
+}
+
+.fleetTitle {
+  margin: 0;
+  color: var(--text-color);
+}
+
+.fleetDetails {
+  margin: 0.55rem 0 0;
+  color: var(--muted-text-color);
+}
+
+.fleetCta {
+  display: inline-block;
+  margin-top: 0.7rem;
+  text-decoration: none;
+  color: var(--brand-color);
+  font-weight: 700;
+}
+
+/* AIRPORT */
+.airportGrid {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.airportCard {
+  background: rgba(15, 26, 48, 0.55);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  padding: 1rem;
+  backdrop-filter: blur(10px);
+}
+
+.airportTitle {
+  margin: 0;
+  color: var(--text-color);
+}
+
+.airportText {
+  margin: 0.55rem 0 0;
+  color: var(--muted-text-color);
+}
+
+.airportButton {
+  display: inline-block;
+  margin-top: 0.7rem;
+  text-decoration: none;
+  color: var(--brand-color);
+  font-weight: 700;
+}
+
+/* TESTIMONIALS */
+.testimonialsGrid {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.testimonialCard {
+  margin: 0;
+  background: rgba(15, 26, 48, 0.55);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  padding: 1rem;
+  backdrop-filter: blur(10px);
+}
+
+.stars {
+  margin: 0;
+  color: var(--warm);
+}
+
+.quote {
+  margin: 0.55rem 0 0;
+  color: var(--text-color);
+  line-height: 1.5;
+}
+
+.author {
+  margin-top: 0.65rem;
+  color: var(--muted-text-color);
+  font-size: 0.92rem;
+}
+
+/* SERVICE AREAS */
+.areaList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.areaPill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.4rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-color);
+  background: rgba(15, 26, 48, 0.55);
+  color: var(--text-color);
+  font-weight: 600;
+}
+
+@media (max-width: 860px) {
+  .trustBar {
+    grid-template-columns: 1fr;
+  }
+
+  .featuredGrid {
+    grid-template-columns: 1fr;
+  }
+}

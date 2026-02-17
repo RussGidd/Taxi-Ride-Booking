@@ -1,0 +1,32 @@
+.pageSection {
+  min-height: 40vh;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  gap: 0.55rem;
+}
+
+.code {
+  margin: 0;
+  color: var(--brand-color);
+  font-weight: 700;
+}
+
+.title {
+  margin: 0;
+}
+
+.text {
+  margin: 0;
+  color: var(--muted-text-color);
+}
+
+.homeLink {
+  justify-self: center;
+  margin-top: 0.6rem;
+  text-decoration: none;
+  color: #061018;
+  background: var(--brand-color);
+  padding: 0.65rem 0.95rem;
+  border-radius: 10px;
+}

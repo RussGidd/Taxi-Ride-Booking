@@ -1,0 +1,32 @@
+.pageSection {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 16px 18px 24px;
+  background: rgba(15, 26, 48, 0.55);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  backdrop-filter: blur(10px);
+  box-shadow: var(--shadow);
+}
+
+.pageTitle {
+  margin: 0;
+  color: var(--text-color);
+}
+
+.sectionTitle {
+  margin: 1.2rem 0 0.45rem;
+  color: var(--text-color);
+  font-size: 1.1rem;
+}
+
+.pageText {
+  margin: 0;
+  color: var(--muted-text-color);
+  line-height: 1.65;
+}
+
+.inlineLink {
+  color: var(--brand-color);
+  text-decoration: underline;
+}

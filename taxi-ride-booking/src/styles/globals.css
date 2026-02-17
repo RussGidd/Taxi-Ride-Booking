@@ -1,0 +1,88 @@
+:root {
+  /* Core */
+  --bg: #0b1220;
+  --surface: #0f1a30;
+  --text: #eaf0ff;
+  --muted: rgba(234, 240, 255, 0.78);
+
+  /* Accent */
+  --accent: #22d3ee;
+  --accent-2: #fb7185;
+  --warm: #c08457;
+
+  /* UI */
+  --border: rgba(234, 240, 255, 0.18);
+  --shadow: 0 18px 50px rgba(0, 0, 0, 0.45);
+  --radius: 18px;
+
+  /* Compatibility aliases used across existing modules */
+  --brand-color: var(--accent);
+  --text-color: var(--text);
+  --muted-text-color: var(--muted);
+  --page-background: var(--bg);
+  --surface-color: var(--surface);
+  --border-color: var(--border);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--text);
+  background: radial-gradient(1200px 700px at 20% -10%, rgba(34, 211, 238, 0.18), transparent 60%),
+    radial-gradient(900px 600px at 90% 10%, rgba(251, 113, 133, 0.10), transparent 55%), var(--bg);
+  line-height: 1.4;
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid rgba(34, 211, 238, 0.75);
+  outline-offset: 3px;
+  border-radius: 10px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  line-height: 1.2;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+@media (prefers-contrast: more) {
+  :root {
+    --border-color: rgba(255, 255, 255, 0.24);
+  }
+}
+
+header,
+footer {
+  color: var(--text);
+}
+
+header a,
+footer a {
+  color: inherit;
+}
